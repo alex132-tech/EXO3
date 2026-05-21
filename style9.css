@@ -1,0 +1,128 @@
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    height: 200vh;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    margin: 40px auto;
+    width: 80%;
+    align-items: center;
+    padding: 10px;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 70px;
+}
+.Navigation{
+    display: flex;
+    width: 70%;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-size: 35px;
+    font-weight: bold;
+}
+.logo span{
+    font-size: 38px;
+    color: #6858BB;
+    font-style: italic;
+}
+.logo i{
+    font-size: 18px;
+    color: #6858BB;
+    position: relative;
+    bottom: 15px;
+    left: 4px;
+}
+ul li a{
+   font-size: 20px;
+   color: black;
+}
+.lien{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+a{
+    text-decoration: none;
+}
+.lien .lien1{
+    background-color: white;
+    color: black;
+    border-radius: 40px;
+}
+.lien .lien2{
+    background-color: white;
+    color: #6858BB;
+    border-radius: 40px;
+}
+.lien .lien3{
+    background-color: #6858BB;
+    color: white;
+    border-radius: 15px;
+    padding: 10px 30px;
+}
+.lien3:hover{
+    background-color: white;
+    color: #6858BB;
+    border: 2px solid #6858BB;; 
+}
+section{
+    display: flex;
+    margin: 30px auto;
+    width: 85%;
+    padding: 10px;
+}
+.Gauche{
+    border: 5px solid #3DE4DC;
+    padding: 20px;
+    width: 50%;
+    flex-direction: column;
+    gap: 25px;
+}
+ h1{
+    font-size: 4em;
+}
+.Gauche p{
+    font-size: 20px;
+}
+.bt{
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+    align-items: center;
+}
+.bt a{
+    background-color: #6858BB;
+    color: white;
+    border-radius: 10px;
+    padding: 15px 30px;
+    text-decoration: none;
+} 
+.bt a:hover{
+    background-color:white;
+    color: #6858BB;
+    border: 2px solid #6858BB;
+}
+.bas{
+    display: flex;
+    justify-content: center;
+    width: 60%;
+    margin: 0px auto;
+    gap: 15px;
+}
+.bas i{
+   font-size: 3em;
+   color: #FCB597; 
+}
+h2{
+    font-size: 3em;
+    color:#6858BB ;
+}
